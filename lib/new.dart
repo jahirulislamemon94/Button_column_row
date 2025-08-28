@@ -10,6 +10,6 @@ class New extends StatefulWidget {
 class _NewState extends State<New> {
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return Scaffold();
   }
 }
